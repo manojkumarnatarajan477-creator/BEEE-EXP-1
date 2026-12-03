@@ -54,14 +54,16 @@ b. To verify Kirchhoff's Current Law (KCL) for the given circuit.
 
 ### A. KVL circuit diagram
 
-<img width="988" height="567" alt="image" src="https://github.com/user-attachments/assets/38b556e4-1f95-4e66-8956-2315c6d6c7d6" />
+<img width="1013" height="582" alt="image" src="https://github.com/user-attachments/assets/52f67246-13d0-4f97-8ebe-82834d19e35e" />
+
 
 
 **Figure 1:** KVL verification circuit
 
 ### B. KCL circuit diagram
 
-<img width="634" height="646" alt="image" src="https://github.com/user-attachments/assets/f20183c8-f837-4216-9123-28d48b6b757b" />
+<img width="910" height="712" alt="image" src="https://github.com/user-attachments/assets/a42e048d-945f-405c-bbe4-51d26ce15e02" />
+
 
 
 **Figure 2:** KCL verification circuit
@@ -108,7 +110,9 @@ According to KVL, **Vs = VR1 + VR2 + VR3**.
 
 Substitute the observed values and verify that the algebraic sum of the voltage drops is approximately equal to the supply voltage.
 
-<img width="1600" height="1200" alt="WhatsApp Image 2026-11-30 at 6 58 05 PM" src="https://github.com/user-attachments/assets/dd86e76a-c75e-48cd-bd9c-76145e46ee1f" />
+<img width="642" height="507" alt="image" src="https://github.com/user-attachments/assets/62686cec-d3e4-4acb-be79-5ebace8af61f" />
+
+<img width="602" height="157" alt="image" src="https://github.com/user-attachments/assets/8cc70e2f-c986-482d-b71d-8834c274ebc6" />
 
 
 **Figure 5:** KVL calculation
@@ -118,7 +122,9 @@ Substitute the observed values and verify that the algebraic sum of the voltage 
 According to KCL, **It = I1 + I2 + I3**.
 
 Substitute the observed values and verify that the total current entering the node is approximately equal to the sum of the branch currents.
-<img width="1600" height="1173" alt="WhatsApp Image 2026-11-30 at 6 58 06 PM" src="https://github.com/user-attachments/assets/c8acfa14-c943-4053-903f-c2dc886a6d59" />
+<img width="603" height="586" alt="image" src="https://github.com/user-attachments/assets/49f1222f-5450-420e-b93a-11e8d7f212f0" />
+
+<img width="597" height="348" alt="image" src="https://github.com/user-attachments/assets/0d7a81e1-909f-4b60-b87a-7e4db5b86325" />
 
 
 **Figure 6:** KCL calculation
